@@ -14,29 +14,42 @@
  * Keep the page open in the browser and refresh after each change.
  */
 
-/* TODO: a rule for `body` that sets
- *       font-family, color, and background-color. */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1f2933;
+  background-color: #f5f3ef;
+}
 
-/* TODO: a rule for `.page` that sets
- *       max-width, and margin (use `0 auto` to centre it). */
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+}
 
-/* TODO: a rule for `header` that sets
- *       display: flex;
- *       justify-content: space-between;
- *       align-items: center;
- *       and one more property of your choosing. */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 2px solid #d9d4cc;
+}
 
-/* TODO: a rule for `nav a` — a descendant selector, so it only affects links
- *       inside the nav — that sets
- *       color, and text-decoration. */
+nav a {
+  color: #0b6e4f;
+  text-decoration: none;
+}
 
-/* TODO: a rule for `.card-list` that sets
- *       display: flex;
- *       gap (any size);
- *       flex-wrap: wrap; */
+.card-list {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
 
-/* TODO: a rule for `.card` that sets
- *       padding, border-radius, and background-color. */
+.card {
+  padding: 16px;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
 
-/* TODO: a rule for `.price` that sets
- *       color, and font-weight. */
+.price {
+  color: #0b6e4f;
+  font-weight: bold;
+}
